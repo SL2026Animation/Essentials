@@ -1,6 +1,6 @@
 //Maya ASCII 2027 scene
 //Name: Throne Room Updated.ma
-//Last modified: Fri, Dec 04, 2026 08:09:40 PM
+//Last modified: Fri, Dec 04, 2026 08:15:01 PM
 //Codeset: 1252
 requires maya "2027";
 requires "stereoCamera" "10.0";
@@ -15,7 +15,7 @@ fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202607171511-52c21617ee";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26300)";
-fileInfo "UUID" "1EA24102-4B27-52C1-1537-6CADC57F0BDD";
+fileInfo "UUID" "7531E5D8-44BE-57B7-EA31-B18A6F2FCEC0";
 fileInfo "license" "education";
 createNode transform -s -n "persp";
 	rename -uid "D7752624-4EB3-CAFF-5FB3-DCA485F0C175";
@@ -84896,14 +84896,14 @@ createNode camera -n "Render_Camera3Shape" -p "Render_Camera3";
 createNode transform -n "directionalLight2";
 	rename -uid "C74C86F4-46A8-D1D0-B646-3F960404B1ED";
 	setAttr ".t" -type "double3" -34.463637944199753 51.028343080312482 -9.676044262827121 ;
-	setAttr ".r" -type "double3" 247.34847223574388 49.458028600119931 3.0870877360275988 ;
+	setAttr ".r" -type "double3" 247.34847223574388 49.458028600119931 3.0870877360275992 ;
 createNode directionalLight -n "directionalLightShape2" -p "directionalLight2";
 	rename -uid "32BCFF82-45DF-48C0-EEEE-A986EC220E0D";
 	setAttr -k off ".v";
 	setAttr ".cl" -type "float3" 0.2173 0.27860001 0.29159999 ;
 	setAttr ".ai_exposure" 2;
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "98F27309-4D6D-CA10-12EE-8982F4C7A3DD";
+	rename -uid "26F2AB51-4D65-EBF6-BBAD-1099F27CC8AE";
 	setAttr -s 18 ".lnk";
 	setAttr -s 18 ".slnk";
 createNode UsdDefaultSettings -n "UsdDefaultRenderSettings";
@@ -84913,16 +84913,16 @@ createNode UsdDefaultSettings -n "UsdDefaultRenderSettings";
 	setAttr ".asp" -type "string" "UsdDefaultRenderSettings,/Render/SceneRenderSettings";
 lockNode -l 1 ;
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "C110A2AD-483C-DC68-B20A-CB9D179CFA20";
+	rename -uid "51DA79E9-45EC-D9CC-8A8F-5398646305DA";
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "BC169AFA-49FE-EE5F-0F84-BB8007A27FD8";
+	rename -uid "7E77BC98-47A5-3126-700D-218EA4CF737C";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "A34342CF-4BC3-A692-152B-5095DD0FDFBC";
+	rename -uid "422D11D7-4B3C-E221-B389-7BBADEF935FB";
 createNode displayLayer -n "defaultLayer";
 	rename -uid "1F54DB6A-41B4-7D2C-2719-9FB4CE308297";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "60CCCFB8-47EC-637A-A14F-F084FF2D714F";
+	rename -uid "415A30CB-45C9-469A-55B0-ADB261914E04";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "0846C52E-45F5-DF6D-901E-D2BD70813C2B";
 	setAttr ".g" yes;
@@ -91904,7 +91904,7 @@ createNode aiOptions -s -n "defaultArnoldRenderOptions";
 	rename -uid "A30B794C-4C55-AD18-48F6-53878C87698C";
 	addAttr -ci true -sn "ARV_options" -ln "ARV_options" -dt "string";
 	setAttr ".version" -type "string" "5.6.1.1";
-	setAttr ".ARV_options" -type "string" "Test Resolution=100%;Camera=Render_Camera3Shape;Color Management.Gamma=1;Color Management.Exposure=0;Background.BG=BG Color;Background.Color=0 0 0;Background.Image=;Background.Scale=1 1;Background.Offset=0 0;Background.Apply Color Management=1;Foreground.Enable FG=0;Foreground.Image=;Foreground.Scale=1 1;Foreground.Offset=0 0;Foreground.Apply Color Management=1;Interactive.FPS=16";
+	setAttr ".ARV_options" -type "string" "Test Resolution=100%;Camera=Render_Camera3Shape;Color Management.Gamma=1;Color Management.Exposure=0;Background.BG=BG Color;Background.Color=0 0 0;Background.Image=;Background.Scale=1  1;Background.Offset=0  0;Background.Apply Color Management=1;Foreground.Enable FG=0;Foreground.Image=;Foreground.Scale=1  1;Foreground.Offset=0  0;Foreground.Apply Color Management=1;Interactive.FPS=16";
 createNode aiAOVFilter -s -n "defaultArnoldFilter";
 	rename -uid "7677A7E5-43F9-13C8-66CE-5AB31C9E699C";
 	setAttr ".ai_translator" -type "string" "gaussian";
@@ -175744,7 +175744,6 @@ createNode polyTweakUV -n "polyTweakUV355";
 createNode shadingEngine -n "MetalGalvanizedSteelWorn001_2K_METALLIC_SG";
 	rename -uid "E5510B0E-4224-C299-F0C8-A5AA5A50B7BF";
 	setAttr ".ihi" 0;
-	setAttr -s 2 ".dsm";
 	setAttr ".ro" yes;
 createNode materialInfo -n "materialInfo16";
 	rename -uid "2888EB71-4599-2773-B2A0-79A7CF1BCC35";
@@ -175779,161 +175778,161 @@ createNode polyAutoProj -n "polyAutoProj158";
 	setAttr ".ps" 0.20000000298023224;
 	setAttr ".dl" yes;
 createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
-	rename -uid "97EC82ED-4DCB-6BCA-1440-9B894929398D";
+	rename -uid "83345CF8-4004-6175-152B-71A6D70BC561";
 	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
-	setAttr ".tgi[0].vl" -type "double2" 125207.75292645053 -3347.1685768612033 ;
-	setAttr ".tgi[0].vh" -type "double2" 137147.46557018094 5875.7232257808473 ;
+	setAttr ".tgi[0].vl" -type "double2" 138726.26141630352 -4399.8196154683228 ;
+	setAttr ".tgi[0].vh" -type "double2" 153361.56009206662 6905.291337666039 ;
 	setAttr -s 50 ".tgi[0].ni";
 	setAttr ".tgi[0].ni[0].x" 18648.572265625;
 	setAttr ".tgi[0].ni[0].y" 262.85714721679688;
 	setAttr ".tgi[0].ni[0].nvs" 1923;
-	setAttr ".tgi[0].ni[1].x" 11150;
-	setAttr ".tgi[0].ni[1].y" 18.571428298950195;
-	setAttr ".tgi[0].ni[1].nvs" 2387;
-	setAttr ".tgi[0].ni[2].x" 30362.619140625;
-	setAttr ".tgi[0].ni[2].y" 3768.96044921875;
-	setAttr ".tgi[0].ni[2].nvs" 1923;
-	setAttr ".tgi[0].ni[3].x" 19598.572265625;
-	setAttr ".tgi[0].ni[3].y" 291.42855834960938;
+	setAttr ".tgi[0].ni[1].x" 11171.4287109375;
+	setAttr ".tgi[0].ni[1].y" -18.571428298950195;
+	setAttr ".tgi[0].ni[1].nvs" 1971;
+	setAttr ".tgi[0].ni[2].x" 11171.4287109375;
+	setAttr ".tgi[0].ni[2].y" -18.571428298950195;
+	setAttr ".tgi[0].ni[2].nvs" 1971;
+	setAttr ".tgi[0].ni[3].x" 12030.3076171875;
+	setAttr ".tgi[0].ni[3].y" -149.59626770019531;
 	setAttr ".tgi[0].ni[3].nvs" 1923;
-	setAttr ".tgi[0].ni[4].x" 11171.4287109375;
+	setAttr ".tgi[0].ni[4].x" 11482.857421875;
 	setAttr ".tgi[0].ni[4].y" -18.571428298950195;
-	setAttr ".tgi[0].ni[4].nvs" 1971;
-	setAttr ".tgi[0].ni[5].x" 20570;
-	setAttr ".tgi[0].ni[5].y" 1624.2857666015625;
-	setAttr ".tgi[0].ni[5].nvs" 2050;
+	setAttr ".tgi[0].ni[4].nvs" 1923;
+	setAttr ".tgi[0].ni[5].x" 92812.96875;
+	setAttr ".tgi[0].ni[5].y" 2800.58544921875;
+	setAttr ".tgi[0].ni[5].nvs" 1923;
 	setAttr ".tgi[0].ni[6].x" 11482.857421875;
 	setAttr ".tgi[0].ni[6].y" -18.571428298950195;
 	setAttr ".tgi[0].ni[6].nvs" 1923;
-	setAttr ".tgi[0].ni[7].x" 11171.4287109375;
-	setAttr ".tgi[0].ni[7].y" -18.571428298950195;
-	setAttr ".tgi[0].ni[7].nvs" 1971;
-	setAttr ".tgi[0].ni[8].x" 92878.5703125;
-	setAttr ".tgi[0].ni[8].y" 1557.142822265625;
-	setAttr ".tgi[0].ni[8].nvs" 1923;
-	setAttr ".tgi[0].ni[9].x" 16957.142578125;
-	setAttr ".tgi[0].ni[9].y" 120;
+	setAttr ".tgi[0].ni[7].x" 93034.390625;
+	setAttr ".tgi[0].ni[7].y" 2800.58544921875;
+	setAttr ".tgi[0].ni[7].nvs" 1923;
+	setAttr ".tgi[0].ni[8].x" 18931.83203125;
+	setAttr ".tgi[0].ni[8].y" 470.16860961914062;
+	setAttr ".tgi[0].ni[8].nvs" 1971;
+	setAttr ".tgi[0].ni[9].x" 30584.048828125;
+	setAttr ".tgi[0].ni[9].y" 3768.96044921875;
 	setAttr ".tgi[0].ni[9].nvs" 1923;
-	setAttr ".tgi[0].ni[10].x" 18092.857421875;
-	setAttr ".tgi[0].ni[10].y" 248.57142639160156;
-	setAttr ".tgi[0].ni[10].nvs" 2050;
+	setAttr ".tgi[0].ni[10].x" 93265.203125;
+	setAttr ".tgi[0].ni[10].y" 2874.09912109375;
+	setAttr ".tgi[0].ni[10].nvs" 1971;
 	setAttr ".tgi[0].ni[11].x" 11498.5712890625;
 	setAttr ".tgi[0].ni[11].y" 18.571428298950195;
 	setAttr ".tgi[0].ni[11].nvs" 1923;
-	setAttr ".tgi[0].ni[12].x" 11482.857421875;
-	setAttr ".tgi[0].ni[12].y" -18.571428298950195;
+	setAttr ".tgi[0].ni[12].x" 19181.33203125;
+	setAttr ".tgi[0].ni[12].y" 483.30523681640625;
 	setAttr ".tgi[0].ni[12].nvs" 1923;
-	setAttr ".tgi[0].ni[13].x" 20570;
-	setAttr ".tgi[0].ni[13].y" 492.85714721679688;
-	setAttr ".tgi[0].ni[13].nvs" 2050;
-	setAttr ".tgi[0].ni[14].x" 92807.609375;
-	setAttr ".tgi[0].ni[14].y" 2627.348388671875;
-	setAttr ".tgi[0].ni[14].nvs" 1923;
-	setAttr ".tgi[0].ni[15].x" 93576.6328125;
-	setAttr ".tgi[0].ni[15].y" 2874.09912109375;
-	setAttr ".tgi[0].ni[15].nvs" 1923;
-	setAttr ".tgi[0].ni[16].x" 11501.4287109375;
-	setAttr ".tgi[0].ni[16].y" -7.1428570747375488;
+	setAttr ".tgi[0].ni[13].x" 31119.4921875;
+	setAttr ".tgi[0].ni[13].y" 3776.699951171875;
+	setAttr ".tgi[0].ni[13].nvs" 1923;
+	setAttr ".tgi[0].ni[14].x" 93378.5703125;
+	setAttr ".tgi[0].ni[14].y" 1654.2857666015625;
+	setAttr ".tgi[0].ni[14].nvs" 2387;
+	setAttr ".tgi[0].ni[15].x" 131111.421875;
+	setAttr ".tgi[0].ni[15].y" 1481.4285888671875;
+	setAttr ".tgi[0].ni[15].nvs" 2050;
+	setAttr ".tgi[0].ni[16].x" 92807.609375;
+	setAttr ".tgi[0].ni[16].y" 2627.348388671875;
 	setAttr ".tgi[0].ni[16].nvs" 1923;
-	setAttr ".tgi[0].ni[17].x" 12251.736328125;
-	setAttr ".tgi[0].ni[17].y" -149.59626770019531;
+	setAttr ".tgi[0].ni[17].x" 11501.4287109375;
+	setAttr ".tgi[0].ni[17].y" -7.1428570747375488;
 	setAttr ".tgi[0].ni[17].nvs" 1923;
-	setAttr ".tgi[0].ni[18].x" 93265.203125;
-	setAttr ".tgi[0].ni[18].y" 2874.09912109375;
+	setAttr ".tgi[0].ni[18].x" 18337.142578125;
+	setAttr ".tgi[0].ni[18].y" 262.85714721679688;
 	setAttr ".tgi[0].ni[18].nvs" 1971;
-	setAttr ".tgi[0].ni[19].x" 19287.142578125;
-	setAttr ".tgi[0].ni[19].y" 291.42855834960938;
+	setAttr ".tgi[0].ni[19].x" 11171.4287109375;
+	setAttr ".tgi[0].ni[19].y" -18.571428298950195;
 	setAttr ".tgi[0].ni[19].nvs" 1971;
-	setAttr ".tgi[0].ni[20].x" 18537.142578125;
-	setAttr ".tgi[0].ni[20].y" 12.857142448425293;
-	setAttr ".tgi[0].ni[20].nvs" 1922;
-	setAttr ".tgi[0].ni[21].x" 92395.7109375;
-	setAttr ".tgi[0].ni[21].y" 1067.142822265625;
+	setAttr ".tgi[0].ni[20].x" 18092.857421875;
+	setAttr ".tgi[0].ni[20].y" 248.57142639160156;
+	setAttr ".tgi[0].ni[20].nvs" 2050;
+	setAttr ".tgi[0].ni[21].x" 16957.142578125;
+	setAttr ".tgi[0].ni[21].y" 120;
 	setAttr ".tgi[0].ni[21].nvs" 1923;
 	setAttr ".tgi[0].ni[22].x" 20570;
 	setAttr ".tgi[0].ni[22].y" -638.5714111328125;
 	setAttr ".tgi[0].ni[22].nvs" 2050;
-	setAttr ".tgi[0].ni[23].x" 31119.4921875;
-	setAttr ".tgi[0].ni[23].y" 3776.699951171875;
+	setAttr ".tgi[0].ni[23].x" 93576.6328125;
+	setAttr ".tgi[0].ni[23].y" 2874.09912109375;
 	setAttr ".tgi[0].ni[23].nvs" 1923;
-	setAttr ".tgi[0].ni[24].x" 19181.33203125;
-	setAttr ".tgi[0].ni[24].y" 483.30523681640625;
-	setAttr ".tgi[0].ni[24].nvs" 1923;
-	setAttr ".tgi[0].ni[25].x" 20570;
-	setAttr ".tgi[0].ni[25].y" -1204.2857666015625;
-	setAttr ".tgi[0].ni[25].nvs" 2050;
-	setAttr ".tgi[0].ni[26].x" 11152.857421875;
-	setAttr ".tgi[0].ni[26].y" -7.1428570747375488;
-	setAttr ".tgi[0].ni[26].nvs" 2387;
-	setAttr ".tgi[0].ni[27].x" 12854.826171875;
-	setAttr ".tgi[0].ni[27].y" -142.96685791015625;
+	setAttr ".tgi[0].ni[24].x" 20570;
+	setAttr ".tgi[0].ni[24].y" 492.85714721679688;
+	setAttr ".tgi[0].ni[24].nvs" 2050;
+	setAttr ".tgi[0].ni[25].x" 16650;
+	setAttr ".tgi[0].ni[25].y" 97.142860412597656;
+	setAttr ".tgi[0].ni[25].nvs" 1923;
+	setAttr ".tgi[0].ni[26].x" 93029.0390625;
+	setAttr ".tgi[0].ni[26].y" 2627.348388671875;
+	setAttr ".tgi[0].ni[26].nvs" 1923;
+	setAttr ".tgi[0].ni[27].x" 92878.5703125;
+	setAttr ".tgi[0].ni[27].y" 1090;
 	setAttr ".tgi[0].ni[27].nvs" 1923;
-	setAttr ".tgi[0].ni[28].x" 11482.857421875;
-	setAttr ".tgi[0].ni[28].y" -18.571428298950195;
-	setAttr ".tgi[0].ni[28].nvs" 1923;
-	setAttr ".tgi[0].ni[29].x" 11171.4287109375;
-	setAttr ".tgi[0].ni[29].y" -18.571428298950195;
-	setAttr ".tgi[0].ni[29].nvs" 1971;
-	setAttr ".tgi[0].ni[30].x" 93802.859375;
-	setAttr ".tgi[0].ni[30].y" 1654.2857666015625;
-	setAttr ".tgi[0].ni[30].nvs" 1923;
-	setAttr ".tgi[0].ni[31].x" 93378.5703125;
-	setAttr ".tgi[0].ni[31].y" 1654.2857666015625;
-	setAttr ".tgi[0].ni[31].nvs" 2387;
-	setAttr ".tgi[0].ni[32].x" 18931.83203125;
-	setAttr ".tgi[0].ni[32].y" 470.16860961914062;
-	setAttr ".tgi[0].ni[32].nvs" 1971;
-	setAttr ".tgi[0].ni[33].x" 92878.5703125;
-	setAttr ".tgi[0].ni[33].y" 1778.5714111328125;
-	setAttr ".tgi[0].ni[33].nvs" 1923;
-	setAttr ".tgi[0].ni[34].x" 92878.5703125;
-	setAttr ".tgi[0].ni[34].y" 1090;
+	setAttr ".tgi[0].ni[28].x" 18537.142578125;
+	setAttr ".tgi[0].ni[28].y" 12.857142448425293;
+	setAttr ".tgi[0].ni[28].nvs" 1922;
+	setAttr ".tgi[0].ni[29].x" 92878.5703125;
+	setAttr ".tgi[0].ni[29].y" 1335.7142333984375;
+	setAttr ".tgi[0].ni[29].nvs" 1923;
+	setAttr ".tgi[0].ni[30].x" 20570;
+	setAttr ".tgi[0].ni[30].y" -1204.2857666015625;
+	setAttr ".tgi[0].ni[30].nvs" 2050;
+	setAttr ".tgi[0].ni[31].x" 12251.736328125;
+	setAttr ".tgi[0].ni[31].y" -149.59626770019531;
+	setAttr ".tgi[0].ni[31].nvs" 1923;
+	setAttr ".tgi[0].ni[32].x" 92878.5703125;
+	setAttr ".tgi[0].ni[32].y" 1557.142822265625;
+	setAttr ".tgi[0].ni[32].nvs" 1923;
+	setAttr ".tgi[0].ni[33].x" 20570;
+	setAttr ".tgi[0].ni[33].y" 1058.5714111328125;
+	setAttr ".tgi[0].ni[33].nvs" 2050;
+	setAttr ".tgi[0].ni[34].x" 12854.826171875;
+	setAttr ".tgi[0].ni[34].y" -142.96685791015625;
 	setAttr ".tgi[0].ni[34].nvs" 1923;
-	setAttr ".tgi[0].ni[35].x" 92878.5703125;
-	setAttr ".tgi[0].ni[35].y" 1335.7142333984375;
+	setAttr ".tgi[0].ni[35].x" 30362.619140625;
+	setAttr ".tgi[0].ni[35].y" 3768.96044921875;
 	setAttr ".tgi[0].ni[35].nvs" 1923;
-	setAttr ".tgi[0].ni[36].x" 92812.96875;
-	setAttr ".tgi[0].ni[36].y" 2800.58544921875;
+	setAttr ".tgi[0].ni[36].x" 92395.7109375;
+	setAttr ".tgi[0].ni[36].y" 1067.142822265625;
 	setAttr ".tgi[0].ni[36].nvs" 1923;
-	setAttr ".tgi[0].ni[37].x" 18337.142578125;
-	setAttr ".tgi[0].ni[37].y" 262.85714721679688;
-	setAttr ".tgi[0].ni[37].nvs" 1971;
-	setAttr ".tgi[0].ni[38].x" 11498.5712890625;
-	setAttr ".tgi[0].ni[38].y" 18.571428298950195;
+	setAttr ".tgi[0].ni[37].x" 92878.5703125;
+	setAttr ".tgi[0].ni[37].y" 1778.5714111328125;
+	setAttr ".tgi[0].ni[37].nvs" 1923;
+	setAttr ".tgi[0].ni[38].x" 17264.28515625;
+	setAttr ".tgi[0].ni[38].y" 55.714286804199219;
 	setAttr ".tgi[0].ni[38].nvs" 1923;
-	setAttr ".tgi[0].ni[39].x" 30584.048828125;
-	setAttr ".tgi[0].ni[39].y" 3768.96044921875;
-	setAttr ".tgi[0].ni[39].nvs" 1923;
-	setAttr ".tgi[0].ni[40].x" 16650;
-	setAttr ".tgi[0].ni[40].y" 97.142860412597656;
+	setAttr ".tgi[0].ni[39].x" 30808.0625;
+	setAttr ".tgi[0].ni[39].y" 3776.699951171875;
+	setAttr ".tgi[0].ni[39].nvs" 1971;
+	setAttr ".tgi[0].ni[40].x" 11482.857421875;
+	setAttr ".tgi[0].ni[40].y" -18.571428298950195;
 	setAttr ".tgi[0].ni[40].nvs" 1923;
-	setAttr ".tgi[0].ni[41].x" 12543.3974609375;
-	setAttr ".tgi[0].ni[41].y" -142.96685791015625;
-	setAttr ".tgi[0].ni[41].nvs" 1971;
-	setAttr ".tgi[0].ni[42].x" 20570;
-	setAttr ".tgi[0].ni[42].y" 1058.5714111328125;
-	setAttr ".tgi[0].ni[42].nvs" 2050;
-	setAttr ".tgi[0].ni[43].x" 93029.0390625;
-	setAttr ".tgi[0].ni[43].y" 2627.348388671875;
+	setAttr ".tgi[0].ni[41].x" 20570;
+	setAttr ".tgi[0].ni[41].y" 1624.2857666015625;
+	setAttr ".tgi[0].ni[41].nvs" 2050;
+	setAttr ".tgi[0].ni[42].x" 12543.3974609375;
+	setAttr ".tgi[0].ni[42].y" -142.96685791015625;
+	setAttr ".tgi[0].ni[42].nvs" 1971;
+	setAttr ".tgi[0].ni[43].x" 11498.5712890625;
+	setAttr ".tgi[0].ni[43].y" 18.571428298950195;
 	setAttr ".tgi[0].ni[43].nvs" 1923;
-	setAttr ".tgi[0].ni[44].x" 93034.390625;
-	setAttr ".tgi[0].ni[44].y" 2800.58544921875;
-	setAttr ".tgi[0].ni[44].nvs" 1923;
-	setAttr ".tgi[0].ni[45].x" 17264.28515625;
-	setAttr ".tgi[0].ni[45].y" 55.714286804199219;
+	setAttr ".tgi[0].ni[44].x" 20570;
+	setAttr ".tgi[0].ni[44].y" -72.857139587402344;
+	setAttr ".tgi[0].ni[44].nvs" 2050;
+	setAttr ".tgi[0].ni[45].x" 93802.859375;
+	setAttr ".tgi[0].ni[45].y" 1654.2857666015625;
 	setAttr ".tgi[0].ni[45].nvs" 1923;
-	setAttr ".tgi[0].ni[46].x" 12030.3076171875;
-	setAttr ".tgi[0].ni[46].y" -149.59626770019531;
-	setAttr ".tgi[0].ni[46].nvs" 1923;
-	setAttr ".tgi[0].ni[47].x" 30808.0625;
-	setAttr ".tgi[0].ni[47].y" 3776.699951171875;
-	setAttr ".tgi[0].ni[47].nvs" 1971;
-	setAttr ".tgi[0].ni[48].x" 20570;
-	setAttr ".tgi[0].ni[48].y" -72.857139587402344;
-	setAttr ".tgi[0].ni[48].nvs" 2050;
-	setAttr ".tgi[0].ni[49].x" 131111.421875;
-	setAttr ".tgi[0].ni[49].y" 1481.4285888671875;
-	setAttr ".tgi[0].ni[49].nvs" 2050;
+	setAttr ".tgi[0].ni[46].x" 19287.142578125;
+	setAttr ".tgi[0].ni[46].y" 291.42855834960938;
+	setAttr ".tgi[0].ni[46].nvs" 1971;
+	setAttr ".tgi[0].ni[47].x" 11152.857421875;
+	setAttr ".tgi[0].ni[47].y" -7.1428570747375488;
+	setAttr ".tgi[0].ni[47].nvs" 2387;
+	setAttr ".tgi[0].ni[48].x" 19598.572265625;
+	setAttr ".tgi[0].ni[48].y" 291.42855834960938;
+	setAttr ".tgi[0].ni[48].nvs" 1923;
+	setAttr ".tgi[0].ni[49].x" 11150;
+	setAttr ".tgi[0].ni[49].y" 18.571428298950195;
+	setAttr ".tgi[0].ni[49].nvs" 2387;
 select -ne :time1;
 	setAttr -av -k on ".cch";
 	setAttr -cb on ".ihi";
@@ -182625,103 +182624,103 @@ connectAttr "polyTweakUV313.out" "polyAutoProj158.ip";
 connectAttr "Upper_PlatformShape.wm" "polyAutoProj158.mp";
 connectAttr "openPBRSurface8SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[0].dn"
 		;
-connectAttr "Red_Button.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
+connectAttr "Metal_Plate.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
 		;
-connectAttr "place2dTexture3.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[2].dn"
+connectAttr "Chair_Padding1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[2].dn"
 		;
-connectAttr "openPBRSurface6SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
+connectAttr "place2dTexture1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
 		;
-connectAttr "Metal_Plate.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[4].dn"
+connectAttr "openPBRSurface4SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[4].dn"
 		;
-connectAttr "areaLightShape27.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[5].dn"
+connectAttr "place2dTexture4.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[5].dn"
 		;
 connectAttr "openPBRSurface5SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[6].dn"
 		;
-connectAttr "Chair1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[7].dn"
+connectAttr "Stairs_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[7].dn"
 		;
-connectAttr "MetalGalvanizedSteelWorn001_2K_METALLIC_Metallic.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[8].dn"
+connectAttr "Lightsaber_Copper.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[8].dn"
 		;
-connectAttr "file1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[9].dn"
+connectAttr "Floor_Panel_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[9].dn"
 		;
-connectAttr "pointLightShape1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[10].dn"
+connectAttr "Stairs.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[10].dn"
 		;
-connectAttr "aiStandardSurface3SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[11].dn"
+connectAttr "aiStandardSurface4SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[11].dn"
 		;
-connectAttr "openPBRSurface3SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[12].dn"
+connectAttr "openPBRSurface7SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[12].dn"
 		;
-connectAttr "areaLightShape31.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[13].dn"
+connectAttr "openPBRSurface9SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[13].dn"
 		;
-connectAttr "place2dTexture5.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[14].dn"
+connectAttr "MetalGalvanizedSteelWorn001_2K_METALLIC.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[14].dn"
 		;
-connectAttr "openPBRSurface10SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[15].dn"
+connectAttr "directionalLightShape2.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[15].dn"
 		;
-connectAttr "aiStandardSurface5SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[16].dn"
+connectAttr "place2dTexture5.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[16].dn"
 		;
-connectAttr "Death_Star_Monitor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[17].dn"
+connectAttr "aiStandardSurface5SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[17].dn"
 		;
-connectAttr "Stairs.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[18].dn"
+connectAttr "Lightsaber_Black.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[18].dn"
 		;
-connectAttr "Lightsaber_Chrome.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[19].dn"
+connectAttr "Chair1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[19].dn"
 		;
-connectAttr "Lightsaber_CamShape.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[20].dn"
+connectAttr "pointLightShape1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[20].dn"
 		;
-connectAttr "MetalGalvanizedSteelWorn001_2K_METALLIC_Normal.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[21].dn"
+connectAttr "file1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[21].dn"
 		;
 connectAttr "areaLightShape29.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[22].dn"
 		;
-connectAttr "openPBRSurface9SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[23].dn"
+connectAttr "openPBRSurface10SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[23].dn"
 		;
-connectAttr "openPBRSurface7SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[24].dn"
+connectAttr "areaLightShape31.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[24].dn"
 		;
-connectAttr "areaLightShape28.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[25].dn"
+connectAttr "place2dTexture2.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[25].dn"
 		;
-connectAttr "Orange_Button.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[26].dn"
+connectAttr "Stairs2_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[26].dn"
 		;
-connectAttr "openPBRSurface2SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[27].dn"
+connectAttr "MetalGalvanizedSteelWorn001_2K_METALLIC_Normal_Node.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[27].dn"
 		;
-connectAttr "openPBRSurface4SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[28].dn"
+connectAttr "Lightsaber_CamShape.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[28].dn"
 		;
-connectAttr "Chair_Padding1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[29].dn"
+connectAttr "MetalGalvanizedSteelWorn001_2K_METALLIC_Roughness.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[29].dn"
 		;
-connectAttr "MetalGalvanizedSteelWorn001_2K_METALLIC_SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[30].dn"
+connectAttr "areaLightShape28.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[30].dn"
 		;
-connectAttr "MetalGalvanizedSteelWorn001_2K_METALLIC.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[31].dn"
+connectAttr "Death_Star_Monitor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[31].dn"
 		;
-connectAttr "Lightsaber_Copper.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[32].dn"
+connectAttr "MetalGalvanizedSteelWorn001_2K_METALLIC_Metallic.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[32].dn"
 		;
-connectAttr "MetalGalvanizedSteelWorn001_2K_METALLIC_BaseColor.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[33].dn"
+connectAttr "areaLightShape32.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[33].dn"
 		;
-connectAttr "MetalGalvanizedSteelWorn001_2K_METALLIC_Normal_Node.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[34].dn"
+connectAttr "openPBRSurface2SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[34].dn"
 		;
-connectAttr "MetalGalvanizedSteelWorn001_2K_METALLIC_Roughness.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[35].dn"
+connectAttr "place2dTexture3.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[35].dn"
 		;
-connectAttr "place2dTexture4.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[36].dn"
+connectAttr "MetalGalvanizedSteelWorn001_2K_METALLIC_Normal.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[36].dn"
 		;
-connectAttr "Lightsaber_Black.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[37].dn"
+connectAttr "MetalGalvanizedSteelWorn001_2K_METALLIC_BaseColor.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[37].dn"
 		;
-connectAttr "aiStandardSurface4SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[38].dn"
+connectAttr "aiSkyDomeLightShape2.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[38].dn"
 		;
-connectAttr "Floor_Panel_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[39].dn"
+connectAttr "Floor_Panel.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[39].dn"
 		;
-connectAttr "place2dTexture2.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[40].dn"
+connectAttr "openPBRSurface3SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[40].dn"
 		;
-connectAttr "Death_Star_Monitor.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[41].dn"
+connectAttr "areaLightShape27.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[41].dn"
 		;
-connectAttr "areaLightShape32.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[42].dn"
+connectAttr "Death_Star_Monitor.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[42].dn"
 		;
-connectAttr "Stairs2_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[43].dn"
+connectAttr "aiStandardSurface3SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[43].dn"
 		;
-connectAttr "Stairs_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[44].dn"
+connectAttr "areaLightShape30.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[44].dn"
 		;
-connectAttr "aiSkyDomeLightShape2.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[45].dn"
+connectAttr "MetalGalvanizedSteelWorn001_2K_METALLIC_SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[45].dn"
 		;
-connectAttr "place2dTexture1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[46].dn"
+connectAttr "Lightsaber_Chrome.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[46].dn"
 		;
-connectAttr "Floor_Panel.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[47].dn"
+connectAttr "Orange_Button.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[47].dn"
 		;
-connectAttr "areaLightShape30.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[48].dn"
+connectAttr "openPBRSurface6SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[48].dn"
 		;
-connectAttr "directionalLightShape2.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[49].dn"
+connectAttr "Red_Button.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[49].dn"
 		;
 connectAttr "aiStandardSurface1SG.pa" ":renderPartition.st" -na;
 connectAttr "aiStandardSurface2SG.pa" ":renderPartition.st" -na;
